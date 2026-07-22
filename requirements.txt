@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+yfinance
+pandas-datareader
+jupyter
+notebook
